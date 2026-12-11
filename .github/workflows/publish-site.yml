@@ -30,7 +30,7 @@ jobs:
       - run: npm ci
       - run: npm run check
         env:
-          BUSINESS_NAME: ${{ vars.BUSINESS_NAME }}
+          BUSINESS_NAME: ${{ vars.BUSINESS_NAME || 'Annieway 96' }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
